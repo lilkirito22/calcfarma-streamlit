@@ -1,6 +1,5 @@
 import streamlit as st
 import math
-from decimal import Decimal, ROUND_SIGNIFICANT
 
 # ─── Configuração da página ───────────────────────────────────────────────────
 st.set_page_config(
